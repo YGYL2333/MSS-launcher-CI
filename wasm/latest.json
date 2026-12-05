@@ -1,10 +1,10 @@
 {
   "upstream": "xpple/cubiomes",
-  "commit": "d7321b4892b59efb08a704c233a8e34c44207bc9",
-  "commitUrl": "https://github.com/xpple/cubiomes/commit/d7321b4892b59efb08a704c233a8e34c44207bc9",
+  "commit": "0b869732a586fb197c1105587d794989e56856d2",
+  "commitUrl": "https://github.com/xpple/cubiomes/commit/0b869732a586fb197c1105587d794989e56856d2",
   "emscripten": "3.1.51",
-  "builtAt": "2026-12-03T23:29:31Z",
-  "runId": "47227637370",
+  "builtAt": "2026-12-05T05:49:24Z",
+  "runId": "47485682491",
   "exports": [
     "set_seed",
     "gen_biomes_tile",
@@ -37,8 +37,8 @@
     },
     "cubiomes.wasm": {
       "downloadUrl": "https://github.com/YGYL2333/MSS-launcher-CI/releases/download/wasm-latest/cubiomes.wasm",
-      "sha256": "86d7bb532e532a9b9db4bc6d24e549e6af15157c0cebdeb378c9b919a14a69dc",
-      "size": 957365
+      "sha256": "2aee9e8a1b018746f11ea40e09dbd5197eef9b8a04ef2c30b43a385f558091a4",
+      "size": 959867
     }
   }
 }
