@@ -1,10 +1,10 @@
 {
   "upstream": "xpple/cubiomes",
-  "commit": "0b869732a586fb197c1105587d794989e56856d2",
-  "commitUrl": "https://github.com/xpple/cubiomes/commit/0b869732a586fb197c1105587d794989e56856d2",
+  "commit": "d99aa29d329cf12ac829f9e8f365adb3c6aeeab2",
+  "commitUrl": "https://github.com/xpple/cubiomes/commit/d99aa29d329cf12ac829f9e8f365adb3c6aeeab2",
   "emscripten": "3.1.51",
-  "builtAt": "2026-12-05T05:49:24Z",
-  "runId": "47485682491",
+  "builtAt": "2026-12-07T05:56:06Z",
+  "runId": "47759803791",
   "exports": [
     "set_seed",
     "gen_biomes_tile",
